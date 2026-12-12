@@ -32,6 +32,6 @@
 		"vitest": "^5.0.0"
 	},
 	"dependencies": {
-		"http-message-sig": "^0.3.0"
+		"http-message-sig": "^0.4.0"
 	}
 }
